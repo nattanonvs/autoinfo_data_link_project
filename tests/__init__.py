@@ -1,0 +1,1 @@
+from . import test_invoice_customer_project_from_sale
